@@ -1,0 +1,168 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f172a; /* Azul escuro de fundo */
+    color: #e2e8f0; /* Texto claro */
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(135deg, #1e1b4b, #311042);
+    padding: 40px 0;
+    text-align: center;
+    border-bottom: 2px solid #06b6d4;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #fff;
+}
+
+header h1 span {
+    color: #06b6d4; /* Detalhe em ciano */
+}
+
+header p {
+    color: #94a3b8;
+    font-size: 1rem;
+    margin-top: 5px;
+}
+
+/* Menu de Navegação */
+nav {
+    background-color: #1e293b;
+    padding: 10px 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 8px 16px;
+    display: block;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #06b6d4;
+}
+
+/* Layout Principal (Grid) */
+main {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+/* Feed de Artigos */
+.feed h2 {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 10px;
+}
+
+.post {
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border-left: 4px solid #06b6d4;
+}
+
+.post h3 {
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.post .meta {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 15px;
+    color: #06b6d4;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+/* Barra Lateral (Sidebar) */
+.sidebar {
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 8px;
+    height: fit-content;
+}
+
+.sidebar h3 {
+    color: #fff;
+    margin-bottom: 15px;
+    margin-top: 20px;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 5px;
+}
+
+.sidebar h3:first-of-type {
+    margin-top: 0;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li a {
+    color: #cbd5e1;
+    text-decoration: none;
+    display: block;
+    padding: 6px 0;
+    transition: color 0.2s;
+}
+
+.sidebar ul li a:hover {
+    color: #06b6d4;
+}
+
+/* Rodapé */
+footer {
+    background-color: #0f172a;
+    text-align: center;
+    padding: 20px 0;
+    color: #64748b;
+    font-size: 0.9rem;
+    border-top: 1px solid #1e293b;
+}
+
+/* Responsividade para Celulares */
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
